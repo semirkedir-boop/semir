@@ -4,9 +4,11 @@ test
 
 ## I miei hobby
 
-- hobby-1
-- hobby-2
-- hobby-3
+*Data: 2026-12-05*
+
+- **hobby-1**
+- **hobby-2**
+- **hobby-3**
 
 [Python](https://www.python.org/)
 semir 
